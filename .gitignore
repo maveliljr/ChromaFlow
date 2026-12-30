@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Note: dist/ and releases/ are intentionally tracked so users can download
+# and install ChromaFlow directly from GitHub without building from source.

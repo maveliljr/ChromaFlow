@@ -1,0 +1,27 @@
+{
+  "name": "chromaflow-uxp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ChromaFlow — 100% offline OKLCH color palette generator plugin for Adobe Photoshop UXP",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "package:ccx": "node package-ccx.mjs",
+    "build:installer": "npm run build && npm run package:ccx && powershell -ExecutionPolicy Bypass -File scripts/build-installer.ps1",
+    "install:ps": "powershell -ExecutionPolicy Bypass -File scripts/install-to-photoshop.ps1",
+    "install:ps:plugins": "powershell -ExecutionPolicy Bypass -File scripts/install-to-photoshop.ps1 -Mode PluginsFolder"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.5"
+  }
+}
